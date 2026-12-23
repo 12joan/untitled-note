@@ -6187,7 +6187,7 @@ __metadata:
     prop-types: "npm:^15.8.1"
     react: "npm:^18.3.1"
     react-dom: "npm:^18.3.1"
-    react-router-dom: "npm:7.18.7"
+    react-router-dom: "npm:7.18.8"
     react-textarea-autosize: "npm:^8.4.1"
     runes: "npm:^0.4.3"
     sass: "npm:^1.109.0"
@@ -7068,21 +7068,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router-dom@npm:7.18.7":
-  version: 7.18.7
-  resolution: "react-router-dom@npm:7.18.7"
+"react-router-dom@npm:7.18.8":
+  version: 7.18.8
+  resolution: "react-router-dom@npm:7.18.8"
   dependencies:
-    react-router: "npm:7.18.7"
+    react-router: "npm:7.18.8"
   peerDependencies:
     react: ">=18"
     react-dom: ">=18"
-  checksum: 10/c320fb77ad8550b9ed6af06a8fe85df313438cbb7f1a62494a852d99f4b1c01ae60af5b0e12597ac9c1bbd98fc07bd2f5f947b084f5d61370282dbd2c1deb217
+  checksum: 10/ecc680dc6b4aeb5b08e9767ae1d5c135c8a28f1b9af87ba696177432782d16d3ad43e03364984fefbf45648156ebf2bb184ffb5d65a7259185137fa96c6f83d7
   languageName: node
   linkType: hard
 
-"react-router@npm:7.18.7":
-  version: 7.18.7
-  resolution: "react-router@npm:7.18.7"
+"react-router@npm:7.18.8":
+  version: 7.18.8
+  resolution: "react-router@npm:7.18.8"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
@@ -7095,7 +7095,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/fef162859233597659709d5c42ae09925f16360706c5f44609d05bc141da8d9b5d49882bd395e2a0d10a67be7c15f398a0f82a5257e7f8afacf944a457df24ed
+  checksum: 10/0a45f5f2692dbd22401cfd3bcecffdcfb0badbbe8202db3dfd915008a2733bb784f5302e627d969d92b45f2a23016745bd226c619d2e559306d212e42c4e9587
   languageName: node
   linkType: hard
 
