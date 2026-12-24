@@ -101,7 +101,7 @@ GEM
     bcrypt (3.1.22)
     bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.27.0)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     builder (3.3.0)
     byebug (13.0.0)
@@ -186,7 +186,7 @@ GEM
     minitest (5.27.0)
     minitest-stub-const (0.6)
     minitest-stub_any_instance (1.0.3)
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     mutex_m (0.3.0)
     net-imap (0.6.8)
       date
