@@ -3305,6 +3305,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"altcha@npm:^3.9.2":
+  version: 3.9.2
+  resolution: "altcha@npm:3.9.2"
+  dependencies:
+    hash-wasm: "npm:^4.13.0"
+  checksum: 10/07b266fdab65e7eeedaf84f384677e7ea01f100c9566e93b48c04b2371b5489d77bcba829b9bc680c0c1972350de288f732ae0315c99f869634e88dda3be0138
+  languageName: node
+  linkType: hard
+
 "ansi-escapes@npm:^4.3.2":
   version: 4.3.2
   resolution: "ansi-escapes@npm:4.3.2"
@@ -4697,6 +4706,13 @@ __metadata:
   dependencies:
     has-symbols: "npm:^1.0.3"
   checksum: 10/c74c5f5ceee3c8a5b8bc37719840dc3749f5b0306d818974141dda2471a1a2ca6c8e46b9d6ac222c5345df7a901c9b6f350b1e6d62763fec877e26609a401bfe
+  languageName: node
+  linkType: hard
+
+"hash-wasm@npm:^4.13.0":
+  version: 4.13.0
+  resolution: "hash-wasm@npm:4.13.0"
+  checksum: 10/3b3ebd1273cc0ef6c248d3163ad640a9c689e9e36cb5d35070a913043c98dff115e13ca96b31b148b33d8fc5be46b6f199c226ab7d8d576082e16282f5ffa844
   languageName: node
   linkType: hard
 
@@ -6153,6 +6169,7 @@ __metadata:
     "@udecode/plate-tabbable": "npm:^36.0.0"
     "@udecode/plate-trailing-block": "npm:^36.0.0"
     "@vitejs/plugin-react": "npm:^6.4.0"
+    altcha: "npm:^3.9.2"
     autoprefixer: "npm:^10.4.14"
     axios: "npm:^1.23.0"
     comlink: "npm:^4.4.2"

@@ -24,6 +24,8 @@ test.describe('Links', () => {
       focus: { path: [0, 0], offset: 15 },
     });
 
+    await page.waitForTimeout(100);
+
     await page.keyboard.press('Meta+Shift+U');
     await page.keyboard.type('https://example.com');
     await page.keyboard.press('Enter');
@@ -90,7 +92,7 @@ test.describe('Links', () => {
     await expect(linkToolbar).not.toBeVisible();
 
     // Hover over link
-    await link.dispatchEvent('mouseenter');
+    await link.hover();
     await expect(linkToolbar).toBeVisible();
 
     // Hover elsewhere

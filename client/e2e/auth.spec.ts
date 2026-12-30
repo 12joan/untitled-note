@@ -7,11 +7,16 @@ let email: string;
 let password: string;
 
 const expectFlashMessage = (page: Page, message: string) =>
-  expect(page.locator('.flash-message').getByText(message)).toHaveCount(1);
+  expect(page.getByText(message)).toHaveCount(1);
 
 const gotoLatestEmail = async (page: Page, to = email) => {
   await page.goto(`/email_previews?to=${encodeURIComponent(to)}`);
   await page.locator('.email-preview').first().click();
+};
+
+const verifyCaptcha = async (page: Page) => {
+  await page.getByRole('checkbox', { name: 'I’m not a robot' }).click();
+  await expect(page.getByText('Verified')).toBeVisible({ timeout: 15_000 });
 };
 
 const signUpWithoutConfirming = async (page: Page) => {
@@ -20,6 +25,7 @@ const signUpWithoutConfirming = async (page: Page) => {
   await page.getByLabel('Email address').fill(email);
   await page.getByLabel('Password', { exact: true }).fill(password);
   await page.getByLabel('Confirm password').fill(password);
+  await verifyCaptcha(page);
   await page.getByRole('button', { name: 'Create account' }).click();
   await expectFlashMessage(page, 'Confirm your email address');
 };
@@ -81,6 +87,7 @@ test.describe('Auth', () => {
     await page.getByText('Sign in').click();
     await page.getByText('Forgot your password').click();
     await page.getByLabel('Email address').fill(email);
+    await verifyCaptcha(page);
     await page
       .getByRole('button', { name: 'Send reset password email' })
       .click();

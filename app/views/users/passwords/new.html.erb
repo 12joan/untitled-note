@@ -1,5 +1,9 @@
 <h1 class="h1">Forgot your password?</h1>
 
+<% content_for :head do %>
+  <%= vite_typescript_tag 'captcha' %>
+<% end %>
+
 <%= form_for(
   resource,
   as: resource_name,
@@ -9,6 +13,8 @@
   <%= render 'users/shared/error_messages', resource: resource %>
 
   <%= render 'users/shared/email_field', f: f %>
+
+  <altcha-widget></altcha-widget>
 
   <%= render 'users/shared/honeypot' %>
 

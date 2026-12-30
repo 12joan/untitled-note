@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 class Users::RegistrationsController < Devise::RegistrationsController
+  include Captchaable
+  prepend_before_action :check_captcha, only: [:create]
+
   layout 'auth_form'
 
   # before_action :configure_sign_up_params, only: [:create]
@@ -55,6 +58,22 @@ class Users::RegistrationsController < Devise::RegistrationsController
 
   def sign_up_enabled?
     Rails.application.config.sign_up_enabled
+  end
+
+  def check_captcha
+    result = verify_captcha
+    return if result.ok?
+
+    self.resource = resource_class.new sign_up_params
+
+    resource.validate
+    resource.errors.add(:base, result.message)
+
+    set_minimum_password_length
+
+    respond_with_navigational(resource) do
+      render :new
+    end
   end
 
   # If you have extra params to permit, append them to the sanitizer.

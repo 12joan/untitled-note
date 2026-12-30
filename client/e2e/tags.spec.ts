@@ -17,6 +17,7 @@ test.describe('Tags', () => {
 
     // Add 'First tag' to Document 1
     await page.getByLabel('Add tags').click();
+    await page.waitForTimeout(100);
     await page.keyboard.type('First tag');
     await page.keyboard.press('Enter');
 
@@ -30,6 +31,7 @@ test.describe('Tags', () => {
 
     // Add and remove 'Second tag' to Document 1
     await page.getByLabel('Add tag').click();
+    await page.waitForTimeout(100);
     await page.keyboard.type('Second tag');
     await page.keyboard.press('Enter');
     await expect(sidebarTags).toContainText('Second tag');
@@ -40,6 +42,7 @@ test.describe('Tags', () => {
 
     // Add 'First tag' to Document 2
     await page.getByLabel('Add tags').click();
+    await page.waitForTimeout(100);
     await page.keyboard.type('Firs');
     await page.keyboard.press('Enter');
 

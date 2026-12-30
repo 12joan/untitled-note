@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 class Users::ConfirmationsController < Devise::ConfirmationsController
+  include Captchaable
+  prepend_before_action :check_captcha, only: [:create]
+
   layout 'auth_form'
 
   # GET /resource/confirmation/new
@@ -18,7 +21,19 @@ class Users::ConfirmationsController < Devise::ConfirmationsController
   #   super
   # end
 
-  # protected
+  protected
+
+  def check_captcha
+    result = verify_captcha
+    return if result.ok?
+
+    self.resource = resource_class.new
+    resource.errors.add(:base, result.message)
+
+    respond_with_navigational(resource) do
+      render :new
+    end
+  end
 
   # The path used after resending confirmation instructions.
   # def after_resending_confirmation_instructions_path_for(resource_name)

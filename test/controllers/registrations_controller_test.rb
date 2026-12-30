@@ -43,6 +43,7 @@ class RegistrationsControllerTest < ActionDispatch::IntegrationTest
         password: 'password',
         password_confirmation: 'password',
       },
+      altcha: 'test',
     }
   end
 end

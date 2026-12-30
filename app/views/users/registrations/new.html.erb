@@ -1,3 +1,7 @@
+<% content_for :head do %>
+  <%= vite_typescript_tag 'captcha' %>
+<% end %>
+
 <% if Rails.application.config.demo_instance %>
   <% content_for :before do %>
     <div class="mt-5 narrow-lg px-5">
@@ -33,6 +37,8 @@
 
   <%= render 'users/shared/email_field', f: f %>
   <%= render 'users/shared/new_password_fields', f: f %>
+
+  <altcha-widget></altcha-widget>
 
   <%= render 'users/shared/honeypot' %>
 
