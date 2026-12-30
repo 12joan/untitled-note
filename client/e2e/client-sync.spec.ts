@@ -11,6 +11,8 @@ test.describe('Client sync', () => {
     await createProject(pageOne);
     await createDocument(pageOne, 'My Document');
 
+    await pageOne.waitForTimeout(1000);
+
     const pageTwo = await context.newPage();
     await pageTwo.goto(pageOne.url());
     await expect(pageTwo.getByLabel('Document title')).toHaveValue(
