@@ -92,7 +92,7 @@ test.describe('Links', () => {
     await expect(linkToolbar).not.toBeVisible();
 
     // Hover over link
-    await link.dispatchEvent('mouseenter');
+    await link.hover();
     await expect(linkToolbar).toBeVisible();
 
     // Hover elsewhere
