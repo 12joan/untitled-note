@@ -26,7 +26,7 @@ test.describe('Mentions', () => {
     await page.keyboard.type('@Oth');
     await page.getByRole('option', { name: 'Other Document' }).click();
 
-    await page.waitForTimeout(100)
+    await page.waitForTimeout(100);
 
     await page.keyboard.press('ArrowLeft');
     await page.keyboard.press('Enter');
