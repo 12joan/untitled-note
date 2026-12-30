@@ -192,16 +192,20 @@ export const dragWithKeyboard: DragFn = async (page, item, ...destinations) => {
 
     for (let i = 0; i < stepsX; i++) {
       await page.keyboard.press(xDirection === 1 ? 'ArrowRight' : 'ArrowLeft');
+      await page.waitForTimeout(100);
     }
 
     for (let i = 0; i < stepsY; i++) {
       await page.keyboard.press(yDirection === 1 ? 'ArrowDown' : 'ArrowUp');
+      await page.waitForTimeout(100);
     }
 
     const finalX = currentPosition.x + stepsX * dragIncrement * xDirection;
     const finalY = currentPosition.y + stepsY * dragIncrement * yDirection;
     currentPosition = { x: finalX, y: finalY };
   };
+
+  await page.waitForTimeout(100);
 
   await item.focus();
   await page.keyboard.press('Space');
