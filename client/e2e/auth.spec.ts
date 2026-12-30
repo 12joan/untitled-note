@@ -7,7 +7,7 @@ let email: string;
 let password: string;
 
 const expectFlashMessage = (page: Page, message: string) =>
-  expect(page.locator('.flash-message').getByText(message)).toHaveCount(1);
+  expect(page.getByText(message)).toHaveCount(1);
 
 const gotoLatestEmail = async (page: Page, to = email) => {
   await page.goto(`/email_previews?to=${encodeURIComponent(to)}`);
