@@ -24,6 +24,8 @@ test.describe('Links', () => {
       focus: { path: [0, 0], offset: 15 },
     });
 
+    await page.waitForTimeout(100);
+
     await page.keyboard.press('Meta+Shift+U');
     await page.keyboard.type('https://example.com');
     await page.keyboard.press('Enter');
