@@ -93,7 +93,7 @@
     "postcss": "^8.5.23",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-import": "^17.0.1",
-    "postcss-preset-env": "^11.6.3",
+    "postcss-preset-env": "^11.6.4",
     "prettier": "^3.10.3",
     "sass": "^2.3.0",
     "scriptjs": "^2.5.9",
